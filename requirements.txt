@@ -1,6 +1,6 @@
 vllm==0.6.4.post1
 openai==1.55.1
-transformers==4.46.3
+transformers==5.0.0rc3
 torch==2.5.1
 tqdm
 python-dotenv
